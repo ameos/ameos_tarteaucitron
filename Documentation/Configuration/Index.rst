@@ -247,6 +247,8 @@ piximedia.piximediaType                            Piximedia Type
 piximedia.piximediaId                              Piximedia Id
 prelinker                                          Prelinker                                        0
 pubdirecte                                         Pubdirecte                                       0
+quantcast                                          Quantcast                                        0
+quantcast.quantcastId                              Quantcast Id (p-XXXXXXXXXXXXX)
 reddit                                             Reddit                                           0
 reddit.redditInit                                  Reddit Init
 reddit.redditAAID                                  Reddit redditAAID
