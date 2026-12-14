@@ -330,6 +330,12 @@ ameos {
 			prelinker = 0
 			#cat=plugin.ameos_tarteaucitron.services.ads; type=boolean; label=Pubdirecte
 			pubdirecte = 0
+			#cat=plugin.ameos_tarteaucitron.services.ads; type=boolean; label=Quantcast
+			quantcast = 0
+			quantcast {
+				#cat=plugin.ameos_tarteaucitron.services.ads; type=string; label=Quantcast Id (p-XXXXXXXXXXXXX)
+				quantcastId =
+			}
 			#cat=plugin.ameos_tarteaucitron.services.ads; type=boolean; label=ShareASale
 			shareasale = 0
 			#cat=plugin.ameos_tarteaucitron.services.ads; type=boolean; label=Twenga

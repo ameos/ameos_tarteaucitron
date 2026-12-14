@@ -2625,6 +2625,15 @@ page {
                 if.value = 1
                 if.equals = {$ameos.tarteaucitron.services.xiti_smarttag}
             }
+
+            2550 = TEXT
+            2550 {
+                value (
+                    tarteaucitron.user.quantcastId = '{$ameos.tarteaucitron.services.quantcast.quantcastId}';
+                    (tarteaucitron.job = tarteaucitron.job || []).push('quantcast');
+                )
+                if.isTrue = {$ameos.tarteaucitron.services.quantcast}
+            }
         }
     }
 }
