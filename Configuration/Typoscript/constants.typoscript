@@ -404,6 +404,8 @@ ameos {
 			twitterembed = 0
 			#cat=plugin.ameos_tarteaucitron.services.social; type=boolean; label=Twitter (timelines)
 			twittertimeline = 0
+			#cat=plugin.ameos_tarteaucitron.services.support; type=boolean; label=Billetweb
+			billetweb = 0
 			#cat=plugin.ameos_tarteaucitron.services.support; type=boolean; label=PureChat
 			purechat = 0
 			purechat {
@@ -662,7 +664,9 @@ ameos {
 				#cat=plugin.ameos_tarteaucitron.services.stats; type=string; label=Matomo Cloud Do Not Track Page Views : true to enable conf
 				matomoDontTrackPageView = 
 				#cat=plugin.ameos_tarteaucitron.services.stats; type=string; label=Matomo Cloud Full Tracking : true to enable conf
-				matomoFullTracking = 
+				matomoFullTracking =
+				#cat=plugin.ameos_tarteaucitron.services.stats; type=string; label=Matomo Cloud Hybrid mode (exempted measurement without consent, full tracking with consent) : true to enable conf
+				matomoHybrid =
 			}
 			#cat=plugin.ameos_tarteaucitron.services.stats; type=boolean; label=Matomo (privacy by design)
 			matomo = 0
