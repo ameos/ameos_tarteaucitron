@@ -367,6 +367,7 @@ matomocloud.matomoHost                                         Matomo Cloud Host
 matomocloud.matomoCustomJSPath                                 Matomo Cloud Custom Js Path
 matomocloud.matomoDontTrackPageView                            Matomo Cloud Do Not Track Page Views : true to enable conf
 matomocloud.matomoFullTracking                                 Matomo Cloud Full Tracking : true to enable conf
+matomocloud.matomoHybrid                                       Matomo Cloud Hybrid mode : true to enable conf
 matomoheatmap                                                  Matomo Heatmap                                                0
 matomohightrack                                                Matomo                                                        0
 matomohightrack.matomoId                                       Matomo Id
@@ -524,6 +525,7 @@ Services - Support
 ==============================  ============================================================  =============
 Property                        Description                                                   Default value
 ==============================  ============================================================  =============
+billetweb                       Billetweb                                                     0
 brevochat                       Brevo Conversations                                           0
 brevochat.brevoConversationsId  Brevo Conversations Id
 crisp                           Crisp Chat                                                    0

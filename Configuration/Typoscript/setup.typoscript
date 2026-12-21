@@ -1276,14 +1276,20 @@ page {
 
                 25 = TEXT
                 25 {
-                    value = tarteaucitron.user.matomoDontTrackPageView = '{$ameos.tarteaucitron.services.matomocloud.matomoDontTrackPageView}';
+                    value = tarteaucitron.user.matomoDontTrackPageView = true;
                     if.isTrue = {$ameos.tarteaucitron.services.matomocloud.matomoDontTrackPageView}
                 }
 
                 26 = TEXT
                 26 {
-                    value = tarteaucitron.user.matomoFullTracking = '{$ameos.tarteaucitron.services.matomocloud.matomoFullTracking}';
+                    value = tarteaucitron.user.matomoFullTracking = true;
                     if.isTrue = {$ameos.tarteaucitron.services.matomocloud.matomoFullTracking}
+                }
+
+                27 = TEXT
+                27 {
+                    value = tarteaucitron.user.matomoHybrid = true;
+                    if.isTrue = {$ameos.tarteaucitron.services.matomocloud.matomoHybrid}
                 }
 
                 30 = TEXT
@@ -2633,6 +2639,12 @@ page {
                     (tarteaucitron.job = tarteaucitron.job || []).push('quantcast');
                 )
                 if.isTrue = {$ameos.tarteaucitron.services.quantcast}
+            }
+
+            2560 = TEXT
+            2560 {
+                value = (tarteaucitron.job = tarteaucitron.job || []).push('billetweb');
+                if.isTrue = {$ameos.tarteaucitron.services.billetweb}
             }
         }
     }
